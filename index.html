@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ApparelX</title>
+
+  <!-- Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<nav class="navbar navbar-expand-lg bg-white fixed-top shadow-sm">
+  <div class="container">
+    <a class="navbar-brand fw-bold" href="#">ApparelX</a>
+    <button class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#menu">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <div class="collapse navbar-collapse" id="menu">
+      <ul class="navbar-nav ms-auto">
+        <li class="nav-item"><a href="#home" class="nav-link">Home</a></li>
+        <li class="nav-item"><a href="#featured" class="nav-link">Featured</a></li>
+        <li class="nav-item"><a href="#products" class="nav-link">Shop</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<!-- Hero Section -->
+<section id="home" class="hero d-flex align-items-center fade-scroll">
+  <div class="container text-center text-white">
+    <h1>Minimal Apparel. Premium Feeling.</h1>
+    <p>Modern essentials designed for everyday elegance.</p>
+    <a href="#products" class="btn btn-light px-4 rounded-pill">Shop Now</a>
+  </div>
+</section>
+
+<!-- Featured Carousel -->
+<section id="featured" class="py-5 bg-white fade-scroll">
+  <div class="container">
+    <h2 class="text-center mb-4 fw-bold">Featured Collection</h2>
+    <div id="featuredCarousel" class="carousel slide" data-bs-ride="carousel">
+      <div class="carousel-inner" id="featured-list"></div>
+
+      <button class="carousel-control-prev" data-bs-target="#featuredCarousel" data-bs-slide="prev">
+        <span class="carousel-control-prev-icon"></span>
+      </button>
+
+      <button class="carousel-control-next" data-bs-target="#featuredCarousel" data-bs-slide="next">
+        <span class="carousel-control-next-icon"></span>
+      </button>
+    </div>
+  </div>
+</section>
+
+<!-- Products Section -->
+<section id="products" class="py-5 fade-scroll">
+  <div class="container">
+    <div class="d-flex flex-wrap justify-content-between align-items-center mb-4">
+      <h2 class="fw-bold">Shop Collection</h2>
+
+      <div class="d-flex gap-2">
+        <select id="category-filter" class="form-select">
+          <option value="all">All</option>
+          <option value="men">Men</option>
+          <option value="women">Women</option>
+        </select>
+
+        <select id="sort-products" class="form-select">
+          <option value="default">Sort</option>
+          <option value="low">Price: Low to High</option>
+          <option value="high">Price: High to Low</option>
+        </select>
+      </div>
+    </div>
+
+    <div class="row" id="product-list"></div>
+  </div>
+</section>
+
+<!-- Sticky Cart -->
+<div class="cart-box fade-scroll">
+  <strong>Cart</strong>
+  <span id="cart-count">0 items</span>
+  <span id="cart-total">$0</span>
+</div>
+
+<!-- Product Modal -->
+<div class="modal fade" id="productModal">
+  <div class="modal-dialog modal-dialog-centered">
+    <div class="modal-content rounded-4 border-0">
+      <img id="modal-img" class="modal-img">
+      <div class="modal-body text-center">
+        <h4 id="modal-name"></h4>
+        <p id="modal-desc"></p>
+        <h5 id="modal-price"></h5>
+        <button id="modal-cart-btn" class="btn btn-dark rounded-pill px-4">Add to Cart</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<footer class="py-4 bg-dark text-white text-center">
+  © 2026 ApparelX. All Rights Reserved.
+</footer>
+
+<!-- Scripts -->
+<script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>

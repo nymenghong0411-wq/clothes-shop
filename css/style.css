@@ -1,0 +1,71 @@
+body {
+  font-family: Arial, sans-serif;
+  background: #f7f7f5;
+  color: #111;
+}
+
+.navbar-brand { letter-spacing: 2px; }
+.nav-link { margin-left: 20px; font-weight: 500; }
+
+.hero {
+  min-height: 100vh;
+  background:
+    linear-gradient(rgba(0,0,0,.35), rgba(0,0,0,.35)),
+    url("https://images.unsplash.com/photo-1445205170230-053b83016050?auto=format&fit=crop&w=1600&q=80") center/cover no-repeat;
+}
+
+.hero h1 { font-size: 4rem; font-weight: 700; }
+.hero p { font-size: 1.2rem; }
+
+.product-card {
+  border: none;
+  border-radius: 22px;
+  overflow: hidden;
+  background: #fff;
+  transition: .3s;
+  cursor: pointer;
+}
+.product-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 20px 40px rgba(0,0,0,.12);
+}
+.product-card img { height: 320px; object-fit: cover; }
+
+.carousel-item img {
+  height: 480px;
+  object-fit: cover;
+  border-radius: 28px;
+}
+
+.cart-box {
+  position: fixed;
+  right: 25px;
+  bottom: 25px;
+  background: #111;
+  color: #fff;
+  padding: 16px 22px;
+  border-radius: 50px;
+  box-shadow: 0 10px 30px rgba(0,0,0,.25);
+  z-index: 999;
+  display: flex;
+  gap: 14px;
+  align-items: center;
+}
+
+.modal-img {
+  height: 420px;
+  width: 100%;
+  object-fit: cover;
+  border-radius: 22px 22px 0 0;
+}
+
+/* Scroll fade animation */
+.fade-scroll {
+  opacity: 0;
+  transform: translateY(40px);
+  transition: all 0.6s ease-out;
+}
+.fade-scroll.show {
+  opacity: 1;
+  transform: translateY(0);
+}
